@@ -6,6 +6,12 @@ A security design and incident response case study by **Swaraj Singh**, demonstr
 
 Editable documents: [Security and GRC report](downloads/Apex_Capital_Security_and_GRC_Report.docx) · [Incident response plan](downloads/Apex_Capital_Incident_Response_Plan.docx).
 
+## Live Website Preview
+
+![Apex Capital Security Controls Lab overview](docs/screenshots/overview.webp)
+
+![Apex Capital Full Report Reader](docs/screenshots/report.webp)
+
 ## What the project demonstrates
 
 - **Risk assessment:** eight scenario risks, explicit likelihood and impact scoring, accountable roles and proposed treatments.
